@@ -1,1 +1,11 @@
 # BIDD330 Modules
+1.  [Module 1: Intro to Power BI, Tableau, & Jupyter Notebook](https://github.com/lberger80/BIDD330_Spring2024/wiki/Module-1:-Intro-to-Power-BI,-Tableau,-&-Jupyter-Notebook)
+2.  [Module 2: Intro to Tableau](https://github.com/lberger80/BIDD330_Spring2024/wiki/Module-2:-Intro-to-Tableau)
+3.  [Module 3: Intro to Power BI and Jupyter Notebook](https://github.com/lberger80/BIDD330_Spring2024/wiki/Module-3:-Intro-to-Power-BI-and-Jupyter-Notebook)
+4.  [Module 4: Intermediate Tableau](https://github.com/lberger80/BIDD330_Spring2024/wiki/Module-4:-Intermediate-Tableau)
+5.  [Module 5: Intermediate Power BI and Jupyter Notebook](https://github.com/lberger80/BIDD330_Spring2024/wiki/Module-5:-Intermediate-Power-BI-and-Jupyter-Notebook)
+6.  [Module 6: Advanced Tableau and Advanced Jupyter Notebook](https://github.com/lberger80/BIDD330_Spring2024/wiki/Module-6:-Advanced-Tableau-and-Advanced-Jupyter-Notebook)
+7.  [Module 7: Advanced Power BI](https://github.com/lberger80/BIDD330_Spring2024/wiki/Module-7:-Advanced-Power-BI)
+8.  [Module 8: Advanced SQL, Python, & Database Administration](https://github.com/lberger80/BIDD330_Spring2024/wiki/Module-8:-Advanced-SQL,-Python,-&-Database-Administration)
+9.  [Module 9: Finals Round 1](https://github.com/lberger80/BIDD330_Spring2024/wiki/Module-9:-Finals-Round-1)
+10. [Module 10: Finals Round 2](https://github.com/lberger80/BIDD330_Spring2024/wiki/Module-10:-Finals-Round-2)
