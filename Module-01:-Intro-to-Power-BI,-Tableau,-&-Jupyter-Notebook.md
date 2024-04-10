@@ -2,6 +2,8 @@ Name: Lora Berger
 Date: 2024-04-09  
 Course: BIDD330  
 Assignment: 01
+[BIDD330 HW1 LBerger Power BI Dashboard](https://app.powerbi.com/groups/777f92d5-bef3-4145-92de-7ca2a66d192b/reports/25e956b5-6019-452a-b339-b43d57737c06/ReportSection?experience=power-bi) 
+
 
 # Creating Power BI Dashboard  
 
