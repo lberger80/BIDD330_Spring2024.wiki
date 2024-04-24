@@ -1,7 +1,7 @@
 Name: Lora Berger  
-Date: 2024-04-14  
+Date: 2024-04-23  
 Course: BIDD330  
-Assignment: 02  
+Assignment: 03  
  
 # Intro to Jupyter Notebook 
 ## Introduction 
